@@ -1,0 +1,8 @@
+{
+  "description": "记录 2027 年想做的 100 件事清单，可添加、分类、勾选完成并看进度。",
+  "entry": "client/dist/index.html",
+  "name": "2027想做的100件事",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "2027xiang-zuo-de-100jian-shi"
+}
